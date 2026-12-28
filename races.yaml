@@ -191,8 +191,8 @@ races:
     price_gbp: 42
     official_url: https://run-fest.com/kew-the-run/kew-gardens-10k/
     source_url: https://run-fest.com/kew-the-run/kew-gardens-10k/
-    status: announced
-    last_verified: 2026-10-02
+    status: sold_out
+    last_verified: 2026-12-28
     confidence: confirmed
     notes: £40 for club runners; standard entry until 31 Jan 2027
 
